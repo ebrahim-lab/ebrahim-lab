@@ -1,7 +1,7 @@
-### Ebrahim Samir
+# Ebrahim Samir
 
-Product Engineer/Full-Stack Engineer (Backend Focus) in Cairo — turning messy business problems into reliable .NET systems and constrained AI tooling.
+Backend engineer in Cairo, mostly working in .NET.
 
-- **Focus:** Distributed orchestration, payment rails, deterministic AI tooling, MCP & agent harnesses
-- **Writing:** [dev.to/ebrahimsamir102](https://dev.to/ebrahimsamir102)
-- **Connect:** [LinkedIn](https://www.linkedin.com/in/ebrahim-samir)
+Interested in database internals, durable execution, and making AI systems predictable.
+
+[Dev.to](https://dev.to/ebrahimsamir102) · [LinkedIn](https://www.linkedin.com/in/ebrahim-samir-99ba54242/)
