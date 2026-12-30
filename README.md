@@ -1,6 +1,6 @@
 # Ebrahim Samir
 
-Backend engineer in Cairo, mostly working in .NET.
+Software engineer in Cairo, mostly working in .NET.
 
 Interested in database internals, durable execution, and making AI systems predictable.
 
